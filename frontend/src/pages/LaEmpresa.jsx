@@ -15,6 +15,7 @@ import arielEslavaImg from '../assets/Agencia/eslava.avif';
 import gonzaloZamudioImg from '../assets/Agencia/contador.avif';
 import edgardoMagnaghiImg from '../assets/Agencia/abogado.avif';
 import franciscoFilippaImg from '../assets/Agencia/diseñador.avif';
+import cesarLombardiImg from '../assets/Agencia/acesor.avif'
 
 const LaEmpresa = () => {
     const { language } = useLanguage();
@@ -55,6 +56,10 @@ const LaEmpresa = () => {
                     name: "Edgardo Magnaghi",
                     role: "Abogado",
                     image: edgardoMagnaghiImg
+                }, {
+                    name: "César Facundo Lombardi",
+                    role: "Asesor Financiero",
+                    image: cesarLombardiImg
                 },
                 {
                     name: "Francisco Filippa",
@@ -100,6 +105,11 @@ const LaEmpresa = () => {
                     name: "Edgardo Magnaghi",
                     role: "Lawyer",
                     image: edgardoMagnaghiImg
+                },
+                {
+                    name: "César Facundo Lombardi",
+                    role: "Financial Advisor",
+                    image: cesarLombardiImg
                 },
                 {
                     name: "Francisco Filippa",
